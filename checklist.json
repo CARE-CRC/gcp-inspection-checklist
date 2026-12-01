@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "version": "1.0",
+    "note": "Educational checklist mapped to public GCP / NMPA inspection themes. Not a regulatory ruling; always follow current laws, the protocol, and your SOPs.",
+    "note_zh": "面向公众 GCP / NMPA 核查主题的教育性清单，非监管裁定；请始终遵循现行法规、方案与内部 SOP。"
+  },
+  "sections": [
+    {
+      "id": "personnel",
+      "title": "Personnel & Training",
+      "title_zh": "人员与培训",
+      "items": [
+        {"en": "Delegation log current, signed and dated before tasks are performed", "zh": "职责授权表为现行版本，任务执行前已签署并注明日期"},
+        {"en": "CVs and job descriptions on file for all staff", "zh": "所有工作人员的个人履历与岗位职责已归档"},
+        {"en": "GCP and protocol training records complete and up to date", "zh": "GCP 与方案培训记录完整且处于有效期内"},
+        {"en": "Training on protocol amendments documented before implementation", "zh": "方案修订的培训在实施前已完成并记录"}
+      ]
+    },
+    {
+      "id": "ethics",
+      "title": "Ethics & Consent",
+      "title_zh": "伦理与知情同意",
+      "items": [
+        {"en": "Ethics committee approvals current and in date", "zh": "伦理委员会批件为现行版本且在有效期内"},
+        {"en": "Informed consent form version matches the approved version", "zh": "知情同意书版本与已批准版本一致"},
+        {"en": "Consent signed and dated by subject and investigator before any study procedure", "zh": "在任何研究程序前，受试者与研究者均已签署并注明日期"},
+        {"en": "Subject copy of signed consent provided", "zh": "已向受试者提供签署后的知情同意书副本"}
+      ]
+    },
+    {
+      "id": "protocol",
+      "title": "Protocol Compliance",
+      "title_zh": "方案遵循",
+      "items": [
+        {"en": "Protocol, amendments and investigator's brochure available at site", "zh": "方案、修订案与研究者手册在中心可及"},
+        {"en": "Inclusion / exclusion criteria verified against source data", "zh": "入排标准已对照源数据核实"},
+        {"en": "Visit windows and procedures followed per protocol", "zh": "访视窗口与操作按方案执行"},
+        {"en": "Protocol deviations logged, assessed and reported", "zh": "方案偏离已记录、评估并报告"}
+      ]
+    },
+    {
+      "id": "investigational_product",
+      "title": "Investigational Product",
+      "title_zh": "试验用药品",
+      "items": [
+        {"en": "IP storage conditions monitored and temperature logs complete", "zh": "试验用药品储存条件受监控，温度记录完整"},
+        {"en": "Drug accountability log reconciles receipt, dispensing and return", "zh": "药品计数记录可核对收发与归还"},
+        {"en": "Randomization / blinding procedures documented", "zh": "随机化 / 盲法操作已记录"},
+        {"en": "Expired or unused IP handled per SOP", "zh": "过期或未使用药品按 SOP 处理"}
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Data & Records",
+      "title_zh": "数据与记录",
+      "items": [
+        {"en": "Source data available, legible and attributable (ALCOA+)", "zh": "源数据可及、清晰且可归属（ALCOA+）"},
+        {"en": "CRF / eCRF entries complete and consistent with source", "zh": "CRF / eCRF 录入完整且与源数据一致"},
+        {"en": "Queries resolved and auditable", "zh": "质疑已关闭且可追溯"},
+        {"en": "Corrections dated, signed and reason documented", "zh": "更正已注明日期、签名并记录原因"},
+        {"en": "Audit trail available for electronic systems", "zh": "电子系统的稽查轨迹可及"}
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Safety Reporting",
+      "title_zh": "安全性报告",
+      "items": [
+        {"en": "AE / SAE recorded in source and CRF", "zh": "AE / SAE 已记录于源数据与 CRF"},
+        {"en": "SAE reported to sponsor / ethics within required timeframe", "zh": "SAE 已在规定时限内报告申办方 / 伦理"},
+        {"en": "Deaths and life-threatening events escalated immediately", "zh": "死亡与危及生命事件已立即上报"},
+        {"en": "Safety reporting training current", "zh": "安全性报告培训处于有效期内"}
+      ]
+    },
+    {
+      "id": "files",
+      "title": "Essential Documents & Filing",
+      "title_zh": "必备文件与归档",
+      "items": [
+        {"en": "Trial Master File / Investigator Site File complete and indexed", "zh": "试验主文件 / 研究者中心文件完整且有索引"},
+        {"en": "Documents version-controlled with clear revision history", "zh": "文件受版本控制，修订历史清晰"},
+        {"en": "Regulatory correspondence and approvals filed", "zh": "法规往来函件与批件已归档"},
+        {"en": "Retention and access controls defined", "zh": "保存期限与访问控制在制度中明确"}
+      ]
+    }
+  ]
+}
