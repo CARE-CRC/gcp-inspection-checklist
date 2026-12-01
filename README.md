@@ -2,8 +2,8 @@
 
 <img src="https://raw.githubusercontent.com/CARE-CRC/.github/main/profile/assets/care-logo.svg" alt="C.A.R.E." width="360" />
 
-[![中文](https://img.shields.io/badge/中文-Chinese-e74c3c?style=for-the-badge)](README_CN.md)
-<img src="https://img.shields.io/badge/EN-English-2ea043?style=for-the-badge" alt="English" />
+<a href="https://github.com/CARE-CRC/gcp-inspection-checklist/blob/main/README_CN.md"><img src="https://img.shields.io/badge/中文-Chinese-e74c3c?style=for-the-badge" alt="中文" /></a>
+<a href="https://github.com/CARE-CRC/gcp-inspection-checklist/blob/main/README.md"><img src="https://img.shields.io/badge/EN-English-2ea043?style=for-the-badge" alt="English" /></a>
 
 <br />
 
